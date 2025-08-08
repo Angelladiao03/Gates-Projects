@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lagro High School &dash; Request Form</title>
+  </head>
+
+  <body>
+    <header>
+      <h1>Lagro High School &dash; Registrar&apos;s Request Form</h1>
+    </header>
+    <section>
+      <form action="submitted.html" method="POST" enctype="multipart/form-data">
+        <label for="fullname">1&period; Student Full Name&colon;</label>
+        <input
+          type="text"
+          id="fullname"
+          placeholder="Last, First, Middle"
+          maxlength="100"
+          required
+        />
+        <br />
+        <br />
+        <label for="gradeandsection"
+          >2&period; Grade &amp; Section&colon;</label
+        >
+        <input
+          type="text"
+          id="gradeandsection"
+          placeholder="Enter here"
+          required
+        />
+        <br />
+        <br />
+        <label for="LRN">3&period; LRN&colon;</label>
+        <input
+          type="text"
+          id="LRN"
+          placeholder="Learner Reference Number"
+          required
+        />
+        <br />
+        <br />
+        <label for="type"
+          >4&period; Type of Document to Request (Multiple
+          Selections)&colon;</label
+        >
+        <br />
+        <label for="Form137">Form 137</label>
+        <input type="checkbox" id="Form137" />
+        <br />
+        <label for="goodmoral">Good Moral Certificate</label>
+        <input type="checkbox" id="goodmoral" />
+        <br />
+        <label for="coe">Certificate of Enrollment</label>
+        <input type="checkbox" id="coe" />
+        <br />
+        <label for="diploma">Diploma</label>
+        <input type="checkbox" id="diploma" />
+        <br />
+        <br />
+        <label for="purpose">5&period; Purpose of Request&colon;</label>
+        <input
+          type="text"
+          id="purpose"
+          placeholder="You must fill out this form"
+          required
+        />
+        <br />
+        <br />
+        <label for="method">6&period; Delivery Method&colon;</label>
+        <br />
+        <label for="pickup">Pick-up</label>
+        <input type="radio" id="pickup" value="pickup" name="method" />
+        <label for="email">Email</label>
+        <input type="radio" id="email" value="email" name="method" />
+        <br />
+        <br />
+        <label for="email">7&period; Email Address&colon;</label>
+        <input
+          type="email"
+          id="email"
+          placeholder="Enter your email here"
+          required
+        />
+        <br />
+        <br />
+        <label for="contact">8&period; Contact Number&colon;</label>
+        <input
+          type="tel"
+          id="contact"
+          placeholder="0912-345-6789"
+          pattern="[0-9]{4}-[0-9]{3}-[0-9]{4}"
+          required
+        />
+        <br />
+        <br />
+        <label for="date">9&period; Preferred Date of Release&colon;</label>
+        <input type="date" id="date" required />
+        <br />
+        <br />
+        <label for="confirm">10&period; Confirmation&colon;</label>
+        <br />
+        <label for="confirmation"
+          >I confirm that the above information is true and correct.</label
+        >
+        <input type="checkbox" id="confirmation" required />
+        <br />
+        <br />
+        <input type="submit" />
+        <input type="reset" />
+      </form>
+    </section>
+  </body>
+</html>
